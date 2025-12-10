@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "392856217439",
+    "project_id": "gestion-49742",
+    "storage_bucket": "gestion-49742.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:392856217439:android:e7129f7f460b6ae0f478ea",
+        "android_client_info": {
+          "package_name": "uqac.dim.gestion"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC9-K2EjCEzlDe9JuPm3LEmjtpY3At8nfw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
